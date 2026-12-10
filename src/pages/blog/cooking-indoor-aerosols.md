@@ -22,7 +22,7 @@ Cooking involves several processes that can release particles into the air.
 
 Heating oils and fats can generate droplets and organic compounds. High temperatures can also promote the formation of particles through evaporation and subsequent condensation.
 
-Frying, grilling, roasting and baking can therefore produce different emission patterns.
+Frying, grilling, roasting and baking can therefore produce different emission patterns. Studies of cooking emissions have documented differences between cooking methods and examined both primary and secondary organic aerosol formation (<span class="citation">Pikmann et al., 2024; El Haddad et al., 2019; Tang & Pfrang, 2023</span>).
 
 The emissions depend on several factors:
 
