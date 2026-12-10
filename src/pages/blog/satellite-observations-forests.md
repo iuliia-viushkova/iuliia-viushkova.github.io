@@ -159,10 +159,3 @@ All in-text references are marked for the same Tiffany treatment:
 ```
 
 The reference lists remain in normal text colour so the coloured citations stand out in the article body.
-
-**Editorial notes before publication:**
-
-- Article 15 deliberately distinguishes suspicious outliers from genuine extreme events. That is an important scientific distinction worth preserving.
-- Article 16 avoids presenting a high correlation coefficient as proof of sensor agreement.
-- Article 17 avoids treating NDVI as a direct biomass or forest-health measurement.
-- I did not force any INAR acknowledgements into this batch: none of the selected references naturally called for one, and Sinclair's work was not directly relevant to these four topics.
