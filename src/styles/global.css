@@ -19,3 +19,6 @@
   .schedule-item { grid-template-columns: 1fr; gap: 7px; }
   .schedule-status { text-align: left; }
 }
+
+/* Markdown article files carry their own H1; the shared layout renders the title from frontmatter. */
+.post .body > h1:first-child { display: none; }
