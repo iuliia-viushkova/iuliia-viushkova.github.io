@@ -1,34 +1,24 @@
 ---
 import '../../styles/global.css';
+import { publicationSchedule } from '../../data/publication-schedule';
 
-const posts = [
-  {
-    category: 'RESEARCH PROFILE',
-    readTime: '8 MIN READ',
-    title: 'From environmental engineering to aerosol physics: how I found my research direction',
-    description: 'A personal route into aerosol science, atmospheric measurements and environmental data — with a few unexpected stops along the way.',
-    href: '/blog/research-profile/',
-    pubDate: '2026-12-10T00:00:00+01:00',
-  },
-  {
-    category: 'INDOOR AIR QUALITY',
-    readTime: '12 MIN READ',
-    title: 'What controls particle concentrations indoors?',
-    description: 'A practical introduction to indoor aerosol dynamics: where particles come from, how they move through a room and what measurements can tell us.',
-    href: '/blog/indoor-particle-concentrations/',
-    pubDate: '2026-12-13T00:00:00+01:00',
-  },
-];
-
-const visiblePosts = posts
-  .filter((post) => new Date(post.pubDate).getTime() <= Date.now())
-  .sort((a, b) => new Date(b.pubDate).getTime() - new Date(a.pubDate).getTime());
+const now = Date.now();
+const publishedPosts = publicationSchedule
+  .filter((post) => new Date(post.publishAt).getTime() <= now)
+  .sort((a, b) => new Date(b.publishAt).getTime() - new Date(a.publishAt).getTime());
+const upcomingPosts = publicationSchedule
+  .filter((post) => new Date(post.publishAt).getTime() > now)
+  .sort((a, b) => new Date(a.publishAt).getTime() - new Date(b.publishAt).getTime());
+const dateLabel = (value: string) => new Date(value).toLocaleDateString('en-GB', {
+  day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Europe/Brussels'
+});
 ---
 <html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width" />
     <title>Blog — Environmental intelligence</title>
+    <meta name="description" content="Research notes and articles on aerosol science, indoor air quality, environmental data and Earth observation." />
   </head>
   <body>
     <header class="top">
@@ -45,17 +35,34 @@ const visiblePosts = posts
         <p class="lede">Technical explanations, project notes and questions from the world of atmospheric science and environmental data.</p>
       </section>
       <section class="section shell">
-        <div class="cards">
-          {visiblePosts.map((post) => (
-            <article class="card">
-              <div class="meta"><span>{post.category}</span><span>{post.readTime}</span></div>
-              <h3>{post.title}</h3>
-              <p>{post.description}</p>
-              <a class="link" href={post.href}>Read article ↗</a>
-            </article>
-          ))}
-        </div>
+        <div class="section-title"><div><div class="eyebrow">PUBLISHED</div><h2>Latest articles</h2></div></div>
+        {publishedPosts.length > 0 ? (
+          <div class="cards">
+            {publishedPosts.map((post) => (
+              <article class="card">
+                <div class="meta"><span>{post.category}</span><span>{post.readTime}</span></div>
+                <h3>{post.title}</h3>
+                <p>{post.description}</p>
+                <a class="link" href={`/blog/${post.slug}/`}>Read article ↗</a>
+              </article>
+            ))}
+          </div>
+        ) : <p class="schedule-empty">The first article is coming soon.</p>}
       </section>
+      {upcomingPosts.length > 0 && (
+        <section class="section shell schedule-section">
+          <div class="section-title"><div><div class="eyebrow">UP NEXT</div><h2>Publication schedule</h2></div></div>
+          <div class="schedule-list">
+            {upcomingPosts.map((post) => (
+              <article class="schedule-item">
+                <div class="schedule-date">{dateLabel(post.publishAt)}</div>
+                <div class="schedule-copy"><h3>{post.title}</h3><p>{post.description}</p></div>
+                <span class="schedule-status">Scheduled</span>
+              </article>
+            ))}
+          </div>
+        </section>
+      )}
     </main>
     <footer class="footer"><div class="shell"><strong>Environmental intelligence</strong><span>© Iuliia Viushkova</span><a href="mailto:iuliia.viushkova@internet.ru">Contact ↗</a></div></footer>
   </body>

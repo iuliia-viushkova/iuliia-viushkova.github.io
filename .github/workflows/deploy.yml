@@ -5,9 +5,9 @@ on:
     branches: [main]
   workflow_dispatch:
   schedule:
-    # Rebuild daily at 09:15 Central European Time (08:15 UTC in winter).
-    # GitHub may delay scheduled workflows during periods of high load.
-    - cron: '15 8 * * *'
+    # Rebuild shortly after midnight in Brussels (00:05 UTC during this winter schedule).
+    # Future article content is released by the build-time publication date check.
+    - cron: '5 0 * * *'
 
 permissions:
   contents: read

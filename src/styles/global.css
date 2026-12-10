@@ -3,3 +3,19 @@
 /* Accessibility: keep all interface and body copy at or above 12 pt. */
 .brand,.brand small,.mark,.top nav,.contact,.eyebrow,.note,.art-label,.btn,.link,.meta,.card p,.rowitem p,.rowitem .num,.timeline-item small,.timeline-item p,.footer,.postmeta{font-size:12pt!important}.prose p,.prose li,.post .body,.post .desc,.lede{font-size:max(12pt,1em)}
 @media(max-width:620px){.top nav a{font-size:12pt}}
+
+
+.citation { color: #5BC0BE; font-weight: 500; }
+.schedule-section { padding-top: 20px; }
+.schedule-list { border-top: 1px solid var(--line); }
+.schedule-item { display: grid; grid-template-columns: 130px minmax(0, 1fr) 100px; gap: 20px; align-items: start; padding: 22px 0; border-bottom: 1px solid var(--line); }
+.schedule-date { color: var(--muted); font: 12pt monospace; white-space: nowrap; }
+.schedule-copy h3 { margin: 0 0 6px; font-size: 16pt; line-height: 1.35; }
+.schedule-copy p { margin: 0; color: var(--muted); font-size: 12pt; line-height: 1.6; }
+.schedule-status { color: #74847a; font: 12pt monospace; text-align: right; }
+.schedule-empty { color: var(--muted); font-size: 12pt; }
+.scheduled-page { min-height: 55vh; }
+@media (max-width: 620px) {
+  .schedule-item { grid-template-columns: 1fr; gap: 7px; }
+  .schedule-status { text-align: left; }
+}
