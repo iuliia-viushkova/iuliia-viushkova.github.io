@@ -60,6 +60,6 @@ The most accurate interpretation is not that satellites photograph air pollution
 
 ## References
 
-Cifuentes, F., Eskes, H., Piters, A., Gomez, J., Douros, J., Pinardi, G., Friedrich, M. M., Dammers, E., Gebetsberger, M., & Boersma, K. F. (2026). Uncertainty assessment of TROPOMI NO₂ over Europe using ground-based remote sensing observations. *Atmospheric Measurement Techniques, 19*, 2437–2460. [https://doi.org/10.5194/amt-19-2437-2026](https://doi.org/10.5194/amt-19-2437-2026)
+Cifuentes, F., Eskes, H., Piters, A., Gomez, J., Douros, J., Pinardi, G., Friedrich, M. M., Dammers, E., Gebetsberger, M., & Boersma, K. F. (2026). Uncertainty assessment of TROPOMI NO₂ over Europe using ground-based remote sensing observations. *Atmospheric Measurement Techniques, 19*, 2437–2477. [https://doi.org/10.5194/amt-19-2437-2026](https://doi.org/10.5194/amt-19-2437-2026)
 
-van Geffen, J., Boersma, K. F., Eskes, H., Sneep, M., ter Linden, M., Zara, M., & Veefkind, J. P. (2022). S5P TROPOMI NO₂ slant column retrieval: Method, stability, uncertainties and comparisons with OMI. *Atmospheric Measurement Techniques, 15*, 2037–2060. [https://doi.org/10.5194/amt-15-2037-2022](https://doi.org/10.5194/amt-15-2037-2022)
+van Geffen, J., Eskes, H., Compernolle, S., Pinardi, G., Verhoelst, T., Lambert, J.-C., Sneep, M., ter Linden, M., Ludewig, A., Boersma, K. F., & Veefkind, J. P. (2022). Sentinel-5P TROPOMI NO₂ retrieval: Impact of version v2.2 improvements and comparisons with OMI and ground-based data. *Atmospheric Measurement Techniques, 15*, 2037–2060. [https://doi.org/10.5194/amt-15-2037-2022](https://doi.org/10.5194/amt-15-2037-2022)
