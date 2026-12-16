@@ -22,3 +22,42 @@
 
 /* Markdown article files carry their own H1; the shared layout renders the title from frontmatter. */
 .post .body > h1:first-child { display: none; }
+
+
+/* About page portrait layout */
+.about-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(220px, 1fr);
+  gap: 40px;
+  align-items: start;
+}
+.about-layout .prose {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding-top: 55px;
+}
+.about-photo {
+  padding-top: 55px;
+}
+.about-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+@media (max-width: 620px) {
+  .about-layout {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  .about-layout .prose {
+    padding-top: 35px;
+  }
+  .about-photo {
+    grid-row: 1;
+    padding-top: 25px;
+    max-width: 320px;
+  }
+}
